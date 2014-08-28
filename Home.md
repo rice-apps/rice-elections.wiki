@@ -2,4 +2,4 @@ Welcome to the rice-elections wiki! Below you will find instructions and resourc
 
 **Pages**
 1. [Setting Up Development Environment](Setting-Up-Development-Environment)
-2. [Admin Account Management](Admin-Account-Management)
+1. [Admin Account Management](Admin-Account-Management)
