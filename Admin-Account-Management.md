@@ -2,6 +2,6 @@ Since there is no registration / account management system implemented in Rice E
 
 **This page shows how to manage organizations and admin accounts.**
 
-In order to carry out any of the steps in this page, please log in to the remote shell api using these instructions.
+In order to carry out any of the steps in this page, please log in to the remote shell api using [these instructions](../Setting-Up-Development-Environment).
 
 ## Creating an Organization
