@@ -11,3 +11,21 @@ s~olwection> from models import models
 s~olwection> new_org = models.Organization(name="New Organization")
 s~olwection> new_org.put()
 ```
+
+## Adding admins
+In order to add admins to an existing organization, simply gather the list of NetIDs of the new admins and the Organization object.
+```
+s~olwection> from models import models
+s~olwection> org = models.get_organization("New Organization")
+s~olwection> voters = ["abc1", "abc2", "abc3"]    # New Admins
+s~olwection> for voter in voters: models.put_admin(voter, voter+"@rice.edu", org)
+```
+
+## Removing admins
+In order to remove admins from an existing organization, simply gather the list of NetIDs of the existing admins and the Organization object.
+```
+s~olwection> from models import models
+s~olwection> org = models.get_organization("New Organization")
+s~olwection> voters = models.get_all_admins(org)
+s~olwection> for voter in voters: models.remove_admin(voter, org)
+```
